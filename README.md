@@ -5,24 +5,24 @@
 
 Ứng dụng thực hiện lấy dữ liệu từ REST API và hiển thị danh sách bài viết dưới dạng học liệu. Người dùng có thể tìm kiếm theo tiêu đề hoặc nội dung, tải lại dữ liệu và kiểm tra lỗi kết nối Internet.
 
-## 3. Liên kết sử dụng
+## 2 . Liên kết sử dụng
 
 - **Expo Snack:https://snack.expo.dev/@baidau/th02_reactnative
 
-## 4. Giao diện ứng dụng
+## 3. Giao diện ứng dụng
 
-### 4.1. Màn hình danh sách học liệu
+### 3.1. Màn hình danh sách học liệu
 
 <img width="1594" height="890" alt="image" src="https://github.com/user-attachments/assets/6dfd947c-d927-4848-aef8-cee010f487f3" />
 
 
-### 4.2. Chức năng tìm kiếm
+### 3.2. Chức năng tìm kiếm
 
 <img width="1537" height="891" alt="image" src="https://github.com/user-attachments/assets/994e3663-d5ab-4bdd-94ea-0d485da44e0f" />
 
 
 
-###4.3 chạy trên điện thoại
+###3.3 chạy trên điện thoại
 
 
 <img width="301" height="654" alt="image" src="https://github.com/user-attachments/assets/2c08be2e-939d-4e44-9114-8f9586e2eabc" />
@@ -30,7 +30,7 @@
 
 
 
-## 5. Chức năng chính
+## 4. Chức năng chính
 
 - Kết nối và lấy dữ liệu từ REST API bằng `fetch()`.
 - Xử lý bất đồng bộ bằng `async/await`.
@@ -42,7 +42,7 @@
 - Có nút Tải lại dữ liệu.
 - Hiển thị lỗi kết nối và hỗ trợ Thử lại.
 
-## 6. API và dữ liệu
+## 5. API và dữ liệu
 
 API sử dụng:
 
@@ -56,7 +56,7 @@ Các trường dữ liệu:
 | title | Tiêu đề |
 | body | Nội dung |
 
-## 7. Cấu trúc thư mục
+## 6. Cấu trúc thư mục
 
 ```text
 TH02_ReactNative/
@@ -78,7 +78,7 @@ TH02_ReactNative/
         └── CourseCard.js
 ```
 
-## 8. Kiến thức đã sử dụng
+## 7. Kiến thức đã sử dụng
 
 - `useState`: Quản lý trạng thái.
 - `useEffect`: Tự động tải dữ liệu khi mở ứng dụng.
@@ -89,7 +89,7 @@ TH02_ReactNative/
 - `Pressable`: Xử lý sự kiện nhấn nút.
 - `filter()` và `includes()`: Tìm kiếm dữ liệu.
 
-## 9. Cách cài đặt và chạy
+## 8. Cách cài đặt và chạy
 
 Cài đặt thư viện:
 
@@ -111,19 +111,5 @@ npx expo start --tunnel
 
 Mở Expo Go trên điện thoại và quét mã QR để chạy ứng dụng.
 
-## 10. Kiểm thử
+ |
 
-| STT | Nội dung kiểm thử | Kết quả mong đợi |
-|---|---|---|
-| 1 | Mở ứng dụng | Hiển thị danh sách |
-| 2 | Tìm kiếm `qui` | Hiển thị bài phù hợp |
-| 3 | Tìm từ khóa không tồn tại | Hiện không có kết quả |
-| 4 | Bấm Tải lại dữ liệu | Tải lại danh sách |
-| 5 | Ngắt Internet | Hiển thị thông báo lỗi |
-| 6 | Bật Internet và Thử lại | Tải dữ liệu thành công |
-
-## 11. Kết luận
-
-Qua bài thực hành, sinh viên đã tìm hiểu cách kết nối REST API với React Native, lấy và hiển thị dữ liệu, tìm kiếm, quản lý trạng thái tải dữ liệu và xử lý lỗi kết nối.
-
-Bài thực hành giúp củng cố kiến thức về React Native và cách làm việc với dữ liệu từ máy chủ.
