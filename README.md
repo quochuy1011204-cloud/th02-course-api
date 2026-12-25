@@ -21,6 +21,8 @@
 <img width="1537" height="891" alt="image" src="https://github.com/user-attachments/assets/994e3663-d5ab-4bdd-94ea-0d485da44e0f" />
 
 ###4.3 chạy trên điện thoại
+
+
 <img width="301" height="654" alt="image" src="https://github.com/user-attachments/assets/2c08be2e-939d-4e44-9114-8f9586e2eabc" />
 <img width="301" height="651" alt="image" src="https://github.com/user-attachments/assets/9d50c483-1f1f-4cef-8bc8-8b192c2e8acf" />
 
